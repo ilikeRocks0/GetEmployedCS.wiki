@@ -1,6 +1,7 @@
 # User Story Issues
 The title is [Feature] Specification.
 The description has 3 sections:
+
 [User Story]
 ...
 
