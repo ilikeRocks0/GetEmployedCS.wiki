@@ -11,15 +11,14 @@ The description has 3 sections:
 [Acceptance Criteria]
 ...
 
-Ex.
+**Ex.**
+
 [Application Management] Folder Creation #84
 
 [User Story]
-
 As a job seeker, I want to create new folders so I can organize the jobs I saved into different categories.
 
-[Details]
-
+[Details]\newline
 Users can create new folders to categorize postings into different categories. Some example include: Applied for, Apply soon, Liked postings, Awaiting reply, Rejected.
 
 [Acceptance Criteria]
