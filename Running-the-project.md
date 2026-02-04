@@ -1,6 +1,8 @@
 # Installing dependecies
 choco install nodejs.install
+
 choco install dotnet-runtime
+
 choco install dotnet-8.0-sdk
 
 # Front End
