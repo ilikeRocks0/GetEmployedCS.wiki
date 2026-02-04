@@ -1,3 +1,8 @@
+# Installing dependecies
+choco install nodejs.install
+choco install dotnet-runtime
+choco install dotnet-8.0-sdk
+
 # Front End
 go to the front-end/src directory
 
