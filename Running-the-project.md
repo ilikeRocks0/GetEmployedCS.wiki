@@ -11,7 +11,7 @@ to host the project
 run ```npm start```
 
 # Back End
-go to the back-end/src directory
+go to the back-end
 
 to run the project
 run ```dotnet run```
