@@ -12,7 +12,7 @@ if you dont already have the dependencies:
 run ```npm install ```
 
 to build the project
-run ```npm build```
+run ```npm run build```
 
 to host the project
 run ```npm start```
