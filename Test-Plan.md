@@ -15,4 +15,8 @@
 |Daniel Gorban | gorband| DanielGorban |Back-end developer|
 
 # Scope
-Define features here
+Features that will be tested:
+* Finding Jobs using a search bar or filtering them using tags
+* Handing state logic of the dating job game (none of the same jobs appearing twice in the game)
+* Managing the state of saved jobs (Whether jobs are liked, applied, rejected)
+* Looking at other peoples profiles on the site. 
