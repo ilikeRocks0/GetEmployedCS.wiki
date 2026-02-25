@@ -1,3 +1,10 @@
+### ChangeLog
+|Version| Change Date| By| Description|
+|---|---|---|---|
+|v1| 2026-02-24 | Marco Gerra | Creating Page|
+
+
+### Roles and Responsibilities
 |Name| NetID| GitHub username| Role|
 |---|---|---|---|
 |Marco Gerra| gerram@myumanitoba.ca| ilikeRocks0| Front-end developer, Meeting Taker|
@@ -5,3 +12,7 @@
 |Luke Steski| steskil@myumanitoba.ca| lukesteski| Back-end developer, Report writer|
 |Karin Plavin| plavink@myumanitoba.ca| KarinP03| Back-end developer |
 |Ty Paragas| paragast@myumanitoba.ca| typrgs| Database Manager, Report writer|
+
+
+#Scope
+### 
