@@ -12,7 +12,7 @@
 |Luke Steski| steskil@myumanitoba.ca| lukesteski| Back-end developer, Report writer|
 |Karin Plavin| plavink@myumanitoba.ca| KarinP03| Back-end developer |
 |Ty Paragas| paragast@myumanitoba.ca| typrgs| Database Manager, Report writer|
-
+|Daniel Gorban | gorband@myumanitoba.ca | DanielGorban |Back-end developer|
 
 # Scope
 Define features here
