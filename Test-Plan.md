@@ -7,12 +7,12 @@
 ### Roles and Responsibilities
 |Name| NetID| GitHub username| Role|
 |---|---|---|---|
-|Marco Gerra| gerram@myumanitoba.ca| ilikeRocks0| Front-end developer, Meeting Taker|
-|Christian Tadena| tadenac@myumanitoba.ca| chtadena| Front-end developer |
-|Luke Steski| steskil@myumanitoba.ca| lukesteski| Back-end developer, Report writer|
-|Karin Plavin| plavink@myumanitoba.ca| KarinP03| Back-end developer |
-|Ty Paragas| paragast@myumanitoba.ca| typrgs| Database Manager, Report writer|
-|Daniel Gorban | gorband@myumanitoba.ca | DanielGorban |Back-end developer|
+|Marco Gerra| gerram| ilikeRocks0| Front-end developer, Meeting Taker|
+|Christian Tadena| tadenac| chtadena| Front-end developer |
+|Luke Steski| steskil| lukesteski| Back-end developer, Report writer|
+|Karin Plavin| plavink| KarinP03| Back-end developer |
+|Ty Paragas| paragast| typrgs| Database Manager, Report writer|
+|Daniel Gorban | gorband| DanielGorban |Back-end developer|
 
 # Scope
 Define features here
