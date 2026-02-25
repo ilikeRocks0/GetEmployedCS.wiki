@@ -1,5 +1,5 @@
 |Name| NetID| GitHub username| Role|
-----------------------------------------------------------------------------
+|---|---|---|---|
 |Marco Gerra| gerram@myumanitoba.ca| ilikeRocks0| Front-end developer, Meeting Taker|
 |Christian Tadena| tadenac@myumanitoba.ca| chtadena| Front-end developer |
 |Luke Steski| steskil@myumanitoba.ca| lukesteski| Back-end developer, Report writer|
