@@ -20,3 +20,8 @@ Features that will be tested:
 * Handing state logic of the dating job game (none of the same jobs appearing twice in the game)
 * Managing the state of saved jobs (Whether jobs are liked, applied, rejected)
 * Looking at other peoples profiles on the site. 
+
+# Testing Tools
+NUnit - Testing Framework
+Coverlet - Code Cover report
+Stryker.NET - Mutation Testing
