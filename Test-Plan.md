@@ -25,3 +25,7 @@ Features that will be tested:
 NUnit - Testing Framework
 Coverlet - Code Cover report
 Stryker.NET - Mutation Testing
+
+### CI/CD Workflow
+On pull requests or merges the CI will restore dependencies, build the both backend and frontend and then run tests.
+Then for CD, the code is then merged and builds/tests for front and back end. Then it creates images and push them to Dockerhub.
