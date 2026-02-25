@@ -22,9 +22,9 @@ Features that will be tested:
 * Looking at other peoples profiles on the site. 
 
 # Testing Tools
-NUnit - Testing Framework
-Coverlet - Code Cover report
-Stryker.NET - Mutation Testing
+* NUnit - Testing Framework
+* Coverlet - Code Cover report
+* Stryker.NET - Mutation Testing
 
 ### CI/CD Workflow
 On pull requests or merges the CI will restore dependencies, build the both backend and frontend and then run tests.
