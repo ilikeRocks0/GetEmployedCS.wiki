@@ -376,6 +376,21 @@ application managemebnt
 search jobs
 dating job game
 
+# Meeting Feb 15:
+### Step 9.5: Health Check!
+everyone to write down 1 thing they want to accomplish before Tuesday and how busy they are.
+
+#### Christian
+i’ll finally be free from professional practices hell after today so i’ll get to finishing the login page and doing most of the reusable frontend components like the navigation header for pages
+
+#### Karin
+I've been swamped last week with comp sec and game dev but looking forward to coding this week and hoping to get a PR done for my current task for job search. Also gonna update the wiki with the sequence diagrams for the features for this sprint at some point
+
+#### Ty
+will hopefully get user queries done by then. i got computer security stuff to start as well as my other class project to work on this week
+
+#### Luke
+After finishing up my professional practices essay today I will finish up the ci pr with the docker container stuff
 
 # Meeting Feb 24:
 ### Step 10:
