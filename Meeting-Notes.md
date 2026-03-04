@@ -335,3 +335,100 @@ There was a lot of discussion on how to add user stories. Here was the main poin
 3. there is only one parent relationship (user story, with technical children tasks) 
 4. each user story should have front-end, back-end, database task.
 5. user stories should represent one feature, user stories that are too similar will be removed
+
+
+# Meeting Feb 3:
+### Step 8: Computer Setup!
+Make sure the entire team can run the following,
+1. Front-end
+2. Backend
+3. Database
+
+#### Running front-end
+1. go to front-end/src
+2. run npm install
+3. npm run build, to build the front end.
+4. npm start, to host it.
+Check the swagger endpoint at localhost:5066/swagger
+
+#### Running back-end
+1. go to back-end (not src)
+2. dotnet run
+
+### env
+Make sure .env file is named correctly and placed in the back-end directory
+
+### Get Database
+Database tool [here](https://dev.mysql.com/downloads/workbench/ )
+
+
+# Meeting Feb 8:
+### Step 9: Sprint Planning!
+- Make sure everyone has a git graphing tool
+- What is our focus for this week
+- Create and Pick tasks
+- Add time estimates to each
+
+#### Features we need to work on this sprint
+Here is the features we have chosen:
+job search community
+application managemebnt
+search jobs
+dating job game
+
+
+# Meeting Feb 24:
+### Step 10:
+Go through test plan
+
+Marco Went through the test plan document and filled out all the requirments: [test plan]( https://github.com/ilikeRocks0/GetEmployedCS/wiki/Test-Plan)
+
+#### Features that will be tested
+* Features that will be tested:
+* Finding Jobs using a search bar or filtering them using tags
+* Handing state logic of the dating job game (none of the same jobs appearing twice in the game)
+* Managing the state of saved jobs (Whether jobs are liked, applied, rejected)
+* Looking at other peoples profiles on the site.
+
+#### Tools we will use
+NUnit - Testing Frameworok
+Coverlet - Code Cover report (https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-code-coverage?tabs=windows)
+Stryker.NET - Mutation Testing (https://learn.microsoft.com/en-us/dotnet/core/testing/mutation-testing)
+
+# Meeting Mar 3:
+### Step 11:
+#### Go through Technique seminar
+
+The team discussed different techniques they can talk about during the seminar. They needed to be skills related to the project so we decided on design patterns we used for the project. The structure we chose is problem -> pattern solution.
+
+#### Problem 1.
+Problem:
+* Internally we only use the User class but we can get data from a user from different sources (Database, front-end). Even though we just use the User class internally.
+* This gives us different types of intermediate classes that make things complicated
+    - newUserData - gotten from front-end to create new user
+    - UserDto - gotten from database
+* Need validation tests at every endpoint.
+
+Design Pattern: adapter class
+
+Solution:
+* allows us to use each object as a User
+* all validation is per class and easy to unit test
+* all components that use the User object can assume the value is true (no need to test null input for random components)
+
+#### Problem 2.
+Problem:
+* we have to do repeated queries (match on userid)
+* looks ugly
+* have to write the same code each time
+
+Design Pattern:
+Builder & Facade design pattern
+
+Solution:
+* lets us do repeated queries thats repeatable 
+* easier to read
+* less duplicated code
+
+#### Final notes:
+We will construct the slides on sunday. The seminar will be 13 minutes long with 2-3 mintutes of questions.
