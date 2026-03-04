@@ -395,8 +395,27 @@ NUnit - Testing Frameworok
 Coverlet - Code Cover report (https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-code-coverage?tabs=windows)
 Stryker.NET - Mutation Testing (https://learn.microsoft.com/en-us/dotnet/core/testing/mutation-testing)
 
-# Meeting Mar 3:
+# Meeting Mar 1:
 ### Step 11:
+#### Features still missing:
+* Swiping page
+* viewable jobs
+* comments on jobs
+
+#### Swiping page feature:
+* any accept just saves the job.
+
+#### For viewable jobs feature:
+we can make a MVP just showing all the jobs saved. Later we can add more complexity with organizing them with folders.
+
+#### For comments on jobs feature:
+we will need there to be comments on jobs
+and clicking the users of the comments should direct them to a page
+url/users/{usedid}
+and fetch the corresponding profile data
+
+# Meeting Mar 3:
+### Step 12:
 #### Go through Technique seminar
 
 The team discussed different techniques they can talk about during the seminar. They needed to be skills related to the project so we decided on design patterns we used for the project. The structure we chose is problem -> pattern solution.
