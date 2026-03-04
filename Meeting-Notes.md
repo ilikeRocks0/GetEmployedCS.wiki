@@ -1,4 +1,4 @@
-# Meeting Jan 16:
+> # Meeting Jan 16:
 ### Step 0: (introduction)
 
 Assign roles and responsibilities:
@@ -95,7 +95,9 @@ Christian brought up Redux:
 1. think of project name.
 
 
-# Meeting Jan 11:
+
+***
+>  Meeting Jan 11:
 ### Step 1: Project Ideas!
 Figure out project Idea
 Figure out Team name
