@@ -268,11 +268,13 @@ Finally, CS GetEmployed has writing tools like an action sentence designer, gene
 
 
 #### Goals Generated
+
 * Set up docker on computer
 * check out the different teams work (data schema, front end, project report) if you havent already.
 * eat chicken sandwhich on thursday.
 
 #### Agenda for next meeting:
+
 * Discuss how we want to do our presentation.
 * Go over completed project purposal.
 
@@ -281,6 +283,7 @@ Finally, CS GetEmployed has writing tools like an action sentence designer, gene
 # Meeting Jan 25:
 ### Step 5: Presentation Preperation!
 #### **Whos speaking for each slide**
+
 The team took time to choose whos going to present each slide. This is the following order that was created.
 ----------------------------------------------------
 Introduction - Christian
@@ -309,15 +312,18 @@ Other - Christian
 ---------------------------------------------------- 
 
 #### **Choosing 1 or 2 repositories**
+
 Karin was really hyped for 1 project repository. Ty brought up git submodules, but Marco said they were annoying to work with. In the end we chose 1 repository.
 
 
 #### Goals Generated
+
 * Put in your presentation notes in project ideas by monday.
 * Move important data to repository.
 
 
 #### Agenda for next meeting:
+
 * Start adding tickets to the repository.
 
 
