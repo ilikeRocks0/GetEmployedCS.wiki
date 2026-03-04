@@ -17,7 +17,7 @@ Meeting 2026-01-07
 
 <br>
 
-## **Assign roles and responsibilities**
+#### **Assign roles and responsibilities**
 **Based on each persons experience and interest the following was chosen for there positions:**
 - Meeting minutes taker (Marco)
 - database manager (Ty)
@@ -29,7 +29,7 @@ There was no resistence.
 
 <br>
 
-## **Prefences (Programming rules)**
+#### **Prefences (Programming rules)**
 **The following programming rules were accepted by the team:**
 - Capital function names
 - brackets are on there own lines
@@ -55,7 +55,7 @@ Karin brought up timing of sprint
 
 <br>
 
-## **Prefences (Programming Languages)**
+#### **Prefences (Programming Languages)**
 **Marco and Christian choose React for front end:**
 
 **The team struggles picking a language for the Logic Layer:**
@@ -81,7 +81,7 @@ Christian brought up Redux:
 
 <br>
 
-## Goals Generated:
+#### Goals Generated:
 1. Should use Linter and Prettier?
 3. Decide Logic layer language and Back end logic
 2. Ask permission to seperate back end and front end?
@@ -89,7 +89,7 @@ Christian brought up Redux:
 
 <br>
 
-## Agenda for next meeting:
+#### Agenda for next meeting:
 1. think about project idea.
 1. place schedule for meet time in lettuce meat.
 1. think of project name.
@@ -101,7 +101,7 @@ Figure out project Idea
 Figure out Team name
 Finialize Language
 
-## **Finalize a Project Ideas**
+#### **Finalize a Project Ideas**
 There was many projects to choose from:
 1. Food Finder/Review app
 2. Inventory Tracker
@@ -111,7 +111,7 @@ There was many projects to choose from:
 6. Gambling 
 Team settled on CS Employment site. For voting we are able to pick any amount of options.
 
-## **Finalize a Project Name**
+#### **Finalize a Project Name**
 Initially we started with
 1. WIP
 2. Natural Intelligence
@@ -127,10 +127,10 @@ But since we just finialized our project idea the team wanted a stronger name. W
 11. To Be Employed is good🇱 
 Mar & Co. Ended up winning the Naming competition. Even though it had nothing to do with our project it was really funny.
 
-## **Finalize Languages for Backend and Database**
+#### **Finalize Languages for Backend and Database**
 Initially, team was hesistent to pick a language for the backend, but after listing c#, python and javascript, C# was the clear winner. Ty also chose to use MySql for the database
 
-## Goals Generated:
+#### Goals Generated:
 1. IMPORTANT: place feature ideas in project ideas
 1. front-end team should plan out the design layout
 2. Database team should think about how to organize the data 
@@ -138,5 +138,5 @@ Initially, team was hesistent to pick a language for the backend, but after list
 4. Start looking into github actions
 5. complete git branch tutorial if not done already
 
-## Agenda for next meeting:
+#### Agenda for next meeting:
 1. Rank Feature ideas that are in project ideas
