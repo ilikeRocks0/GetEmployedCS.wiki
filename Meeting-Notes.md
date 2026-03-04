@@ -248,7 +248,7 @@ Job Search Community (new!)
 #### **Vision statement and summary**
 Ty and Luke were assigned to do the summary and vision statement. Their work is listed below.
 
-### Vision Statement
+#### Vision Statement
 We aim to elevate emerging junior developers and recent grads to help them find work that works for them.
 
 In a time where doubt and uncertainty are common when it comes to finding jobs, we offer support to young talent trying to break into the technology industry. Our service helps junior developers find positions by providing multiple resources to create one source of help in many important aspects of the industry.
@@ -257,7 +257,7 @@ Whether it's improving professional skills like cover letter writing, matching o
 By providing the tools to make job finding easier and applications more likely to be accepted, we make finding a job of user interest more likely, and help employers find better candidates.
 To us, success would look like wide use of our services with quantifiable improvements in application acceptances, community and employer engagement.
 
-### Project Summary
+#### Project Summary
 Our product aims to provide computer science job seekers with an extensive platform that makes the job hunt easy, and even fun. The CS GetEmployed website lets users search for jobs, manage and organize their applications, get notified about new relevant job postings, showcase their prior work experience to potential employers, and leave comments on job postings or reviews for companies. CS GetEmployed also provides various tools for users to improve their writing skills in order to enhance their resumes and cover letters.
 
 Users of CS GetEmployed are able to search for job postings that match filters that they outline, including things like the type of position, the type of employment, any specific required experience, and job location. In addition to searching for and filtering available job postings, users are able to save postings that they are interested in so that they can complete an application at a later time. Users are also able to sort their saved applications into different user-created folders. The job search is made a little more fun by providing users with a gamified interface that lets them swipe left or right to skip or save job postings they are interested in. Busier users that have less time to search for jobs can subscribe to be notified of job postings that match their experience, allowing them to save and apply for relevant jobs without needing to manually search.
