@@ -285,7 +285,7 @@ Finally, CS GetEmployed has writing tools like an action sentence designer, gene
 #### **Whos speaking for each slide**
 
 The team took time to choose whos going to present each slide. This is the following order that was created.
-----------------------------------------------------
+
 Introduction - Christian
 stats - Marco
 
@@ -309,7 +309,6 @@ Front End - Christian
 Back End - Daniel
 Persistence - Ty
 Other - Christian
----------------------------------------------------- 
 
 #### **Choosing 1 or 2 repositories**
 
