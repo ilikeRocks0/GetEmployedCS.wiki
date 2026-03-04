@@ -1,4 +1,4 @@
-# Agenda:
+# Meeting Jan 16:
 ### Step 0: (introduction)
 
 Assign roles and responsibilities:
