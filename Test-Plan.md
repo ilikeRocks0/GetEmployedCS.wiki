@@ -2,7 +2,9 @@
 |Version| Change Date| By| Description|
 |---|---|---|---|
 |v1| 2026-02-24 | Marco Gerra | Creating Page|
-|v1.1| 2026-03-03 | Marco Gerra | Added Tests for GameService|
+|v1.1| 2026-03-03 | Marco Gerra | Added Tests for GameService |
+|v1.2| 2026-03-04 | Marco Gerra | Added Job and User validation |
+|v1.2| 2026-03-05 | Marco Gerra | Added some more Job Test to pass sprint evaluation|
 
 ### Roles and Responsibilities
 |Name| NetID| GitHub username| Role|
