@@ -23,7 +23,7 @@ Features that will be tested:
 * Accessing Jobs from the database 
     - Experiences must have a non-empty string for company name, position title, job description
     - Jobs must have a non-empty string for Job Title, Application Link, Position Type, Employement Type, Job description
-    - Jobs must have a valid Application Link that follows this format (*.*) or (*.*/*) and does not contain any invalid characters for urls
+    - Jobs must have a valid Application Link that follows this format (\*.\*) or (\*.\*/\*) and does not contain any invalid characters for urls
 * Handling state logic of the dating job game (none of the same jobs appearing twice in the game)
     - Cannot Reject or Accept a job before initialization
     - Test Regular Accepting or Rejecting jobs
@@ -32,7 +32,7 @@ Features that will be tested:
 * Testing Users from the database
     - User ID must be greater than 0
     - Email, Username, Password, About must all be non empty strings
-    - Email must follow the format (*@*.*)
+    - Email must follow the format (\*@\*.\*)
 
 # Testing Tools
 * NUnit - Testing Framework
