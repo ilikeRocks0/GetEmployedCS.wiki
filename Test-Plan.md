@@ -4,8 +4,8 @@
 |v1| 2026-02-24 | Marco Gerra | Creating Page|
 |v1.1| 2026-03-03 | Marco Gerra | Added Tests for GameService |
 |v1.2| 2026-03-04 | Marco Gerra | Added Job and User validation |
-|v1.2| 2026-03-05 | Marco Gerra | Added some more Job Test to pass sprint evaluation|
-|v1.2.1| 2026-03-06 | Luke Steski | Slight adjustment to test history, spelling corrections |
+|v1.3| 2026-03-05 | Marco Gerra | Added some more Job Test to pass sprint evaluation|
+|v1.4| 2026-03-06 | Luke Steski | Slight adjustment to test history, spelling corrections |
 
 ### Roles and Responsibilities
 |Name| NetID| GitHub username| Role|
@@ -19,11 +19,19 @@
 
 # Scope
 Features that will be tested:
-* Finding Jobs using a search bar or filtering them using tags
+* Accessing Jobs from the database 
+    - Experiences must have a non-empty string for company name, position title, job description
+    - Jobs must have a non-empty string for Job Title, Application Link, Position Type, Employement Type, Job description
+    - Jobs must have a valid Application Link that follows this format (*.*) or (*.*/*) and does not contain any invalid characters for urls
 * Handling state logic of the dating job game (none of the same jobs appearing twice in the game)
-    - 17 tests to handle logic of the game service class
-* Managing the state of saved jobs (Whether jobs are liked, applied, rejected)
-* Made sufficient unit tests for current implemented features being run with NUnit using stub data.
+    - Cannot Reject or Accept a job before initialization
+    - Test Regular Accepting or Rejecting jobs
+    - Spamming Accept or Reject only changes game stats for valid interaction
+    - Cannot Call GameStats for uninitialized games
+* Testing Users from the database
+    - User ID must be greater than 0
+    - Email, Username, Password, About must all be non empty strings
+    - Email must follow the format (*@*.*)
 
 # Testing Tools
 * NUnit - Testing Framework
