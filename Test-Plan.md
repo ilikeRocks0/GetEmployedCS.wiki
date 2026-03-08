@@ -6,6 +6,7 @@
 |v1.2| 2026-03-04 | Marco Gerra | Added Job and User validation |
 |v1.3| 2026-03-05 | Marco Gerra | Added some more Job Test to pass sprint evaluation|
 |v1.4| 2026-03-06 | Luke Steski | Slight adjustment to test history, spelling corrections |
+|v1.4| 2026-03-08 | Marco Gerra | Added More descriptive test names |
 
 ### Roles and Responsibilities
 |Name| NetID| GitHub username| Role|
