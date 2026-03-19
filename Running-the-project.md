@@ -1,24 +1,24 @@
 # Installing dependecies
-choco install nodejs.install
+```choco install nodejs.install```
 
-choco install dotnet-runtime
+```choco install dotnet-runtime```
 
-choco install dotnet-8.0-sdk
+```choco install dotnet-8.0-sdk```
 
 # Front End
-go to the front-end/src directory
+Go to the front-end/src directory
 
-if you dont already have the dependencies:
+If you don't already have the dependencies:
 run ```npm install ```
 
-to build the project
+To build the project:
 run ```npm run build```
 
-to host the project
+To host the project:
 run ```npm start```
 
 # Back End
-go to the back-end
+Go to the back-end directory
 
-to run the project
-run ```dotnet run```
+To run the project:
+run ```dotnet run --launch-profile https```
