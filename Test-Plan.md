@@ -49,6 +49,10 @@ Features that will be tested:
     - Answering with any other string results in a InvalidException
     - Answering after strong string twice/weak string twice results in an InvalidException 
 
+* Testing QuizGameConnector
+    - Make sure user exists
+    - Make sure user has an active session
+
 # Testing Tools
 * NUnit - Testing Framework
 * Coverlet - Code Cover report
