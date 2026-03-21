@@ -50,8 +50,8 @@ Features that will be tested:
     - Answering after strong string twice/weak string twice results in an InvalidException 
 
 * Testing QuizGameConnector
-    - Make sure user exists
     - Make sure user has an active session
+    - When reinitializing session it should reset stats
 
 # Testing Tools
 * NUnit - Testing Framework
