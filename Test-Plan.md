@@ -53,6 +53,10 @@ Features that will be tested:
     - Make sure user has an active session
     - When reinitializing session it should reset stats
 
+* Testing QuizGameService
+   - Make sure current user is not negative
+   - Make sure answer is not empty
+
 # Testing Tools
 * NUnit - Testing Framework
 * Coverlet - Code Cover report
