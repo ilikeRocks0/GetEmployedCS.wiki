@@ -46,7 +46,8 @@ Features that will be tested:
     - When calling GetNextItem before answering it is registered as a skip
     - Answering with the strong string results in a increase in correct
     - Answering with the weak string results in a increase in incorrect
-    - Answering with a string results in a InvalidExceptionError
+    - Answering with any other string results in a InvalidException
+    - Answering after strong string twice/weak string twice results in an InvalidException 
 
 # Testing Tools
 * NUnit - Testing Framework
