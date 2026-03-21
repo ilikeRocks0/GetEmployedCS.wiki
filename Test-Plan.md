@@ -6,7 +6,8 @@
 |v1.2| 2026-03-04 | Marco Gerra | Added Job and User validation |
 |v1.3| 2026-03-05 | Marco Gerra | Added some more Job Test to pass sprint evaluation|
 |v1.4| 2026-03-06 | Luke Steski | Slight adjustment to test history, spelling corrections |
-|v1.4| 2026-03-08 | Marco Gerra | Added More descriptive test names |
+|v1.5| 2026-03-08 | Marco Gerra | Added More descriptive test names |
+|v2.0| 2026-03-21 | Marco Gerra | Added Tests for Quiz Game|
 
 ### Roles and Responsibilities
 |Name| NetID| GitHub username| Role|
@@ -33,6 +34,19 @@ Features that will be tested:
     - User ID must be greater than 0
     - Email, Username, Password, About must all be non empty strings
     - Email must follow the format (\*@\*.\*)
+
+* Testing Quiz Game Validation
+    - Make sure weak sentence is not empty
+    - Make sure strong sentence is not empty
+
+* Testing Quiz Game Logic
+    - Cannot call Answer before we call GetNextItem
+    - Stats should be empty at the start of the game
+    - When you run out of Quiz Items the Quiz Game returns null
+    - When calling GetNextItem before answering it is registered as a skip
+    - Answering with the strong string results in a increase in correct
+    - Answering with the weak string results in a increase in incorrect
+    - Answering with a string results in a InvalidExceptionError
 
 # Testing Tools
 * NUnit - Testing Framework
