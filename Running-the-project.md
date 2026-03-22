@@ -7,6 +7,8 @@
 
 ```choco install mkcert```
 
+```dotnet tool install -g dotnet-reportgenerator-globaltool```
+
 # Front End
 Go to the front-end/src directory
 
