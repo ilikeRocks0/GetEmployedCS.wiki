@@ -14,7 +14,7 @@ run ```npm install ```
 To build the project:
 run ```npm run build```
 
-To host the project:
+To host the project: (MAKE SURE YOU ARE IN AN ADMIN TERMINAL)
 run ```npm start```
 
 # Back End
