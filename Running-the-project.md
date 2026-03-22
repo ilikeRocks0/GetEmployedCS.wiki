@@ -24,3 +24,6 @@ Go to the back-end directory
 
 To run the project:
 run ```dotnet run --launch-profile https```
+
+you may need to run:
+run ```dotnet dev-certs https --trust```
