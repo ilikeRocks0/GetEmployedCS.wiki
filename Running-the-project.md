@@ -5,6 +5,8 @@
 
 ```choco install dotnet-8.0-sdk```
 
+```choco install mkcert```
+
 # Front End
 Go to the front-end/src directory
 
