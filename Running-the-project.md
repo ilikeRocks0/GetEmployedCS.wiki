@@ -40,3 +40,10 @@ run: ```dotnet test --collect:"XPlat Code Coverage"```
 run: ```reportgenerator -reports:"**/coverage.cobertura.xml" -targetdir:"coverage_html" -reporttypes:Html```
 
 open: the index file in coverage_html/index.htm
+
+# Mutation Testing
+To run code coverage go to the root of the project
+
+run: ```dotnet stryker```
+
+open: a new folder is created StrykerOutput. there should be a link to the reports\mutation-report.html when you run the above command.
