@@ -9,6 +9,8 @@
 
 ```dotnet tool install -g dotnet-reportgenerator-globaltool```
 
+```dotnet tool install -g dotnet-stryker```
+
 # Front End
 Go to the front-end/src directory
 
