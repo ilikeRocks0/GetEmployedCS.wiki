@@ -31,3 +31,12 @@ run ```dotnet run --launch-profile https```
 
 you may need to run:
 run ```dotnet dev-certs https --trust```
+
+# Code Coverage
+To run code coverage go to the root of the project
+
+run: ```dotnet test --collect:"XPlat Code Coverage"```
+
+run: ```reportgenerator -reports:"**/coverage.cobertura.xml" -targetdir:"coverage_html" -reporttypes:Html```
+
+open: the index file in coverage_html/index.htm
