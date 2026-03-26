@@ -21,7 +21,7 @@ To build the project:
 run ```npm run build```
 
 To host the project (Need to open terminal in admin mode): 
-run ```npm start```
+run ```npm run dev```
 
 # Back End
 Go to the back-end directory
