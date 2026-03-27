@@ -34,6 +34,11 @@ Features that will be tested:
     - Test Regular Accepting or Rejecting jobs
     - Spamming Accept or Reject only changes game stats for valid interaction
     - Cannot Call GameStats for uninitialized games
+* Handling state logic of the dating user game (none of the same users appearing twice in the game)
+    - Cannot Reject or Accept a user before initialization
+    - Test Regular Accepting or Rejecting users
+    - Spamming Accept or Reject only changes game stats for valid interaction
+    - Cannot Call GameStats for uninitialized games
 * Testing Users from the database
     - User ID must be greater than 0
     - Email, Username, Password, About must all be non empty strings
