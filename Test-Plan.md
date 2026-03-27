@@ -81,7 +81,7 @@ Then for CD, when the code is merged, it builds/tests for front and back end. Th
 ### Mutation Testing
 Stryker.NET was used to conduct mutation testing on our application. 
 
-### Acceptence Tests
+# Acceptence Tests
 ###### Create Account
 1. On the login page, click Register now!
 2. Click Job Seeker.
