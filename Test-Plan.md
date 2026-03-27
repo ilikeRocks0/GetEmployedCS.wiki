@@ -9,7 +9,7 @@
 |v1.5| 2026-03-08 | Marco Gerra | Added More descriptive test names |
 |v2.0| 2026-03-21 | Marco Gerra | Added Tests for Quiz Game|
 |v2.1| 2026-03-26 | Karin Plavin| Updated layout, added testing levels table, added section for mutation testing|
-
+|v2.2| 2026-03-27 | Marco Gerra | Added Acceptence Tests|
 ### Roles and Responsibilities
 |Name| NetID| GitHub username| Role|
 |---|---|---|---|
@@ -80,3 +80,47 @@ Then for CD, when the code is merged, it builds/tests for front and back end. Th
 
 ### Mutation Testing
 Stryker.NET was used to conduct mutation testing on our application. 
+
+### Acceptence Tests
+###### Create Account
+1. On the login page, click Register now!
+2. Click Job Seeker.
+3. Fill out Job Seeker information.
+4. Observe, you should see a Registration Successful
+###### Login 
+1. fill in the email slot with a valid email.
+2. fill in the password with a valid password that is paired with the email.
+3. Observe, you should be taken to the home page.
+###### Log Out
+1. on the home page, click the top right circle
+2. a bar should've dropped down, click Logout
+3. Observe, you should be taken to the login page
+###### Add Job
+1. on the home page, click the top right circle.
+2. a bar should've dropped down, click Profile.
+3. go to the title Active Postings, click + Post a New Job
+4. Fill in valid data
+5. Click Post Job
+6. Observe, the new job added to the Active Posting List
+###### Remove Job
+1. on the home page, click the top right circle.
+2. a bar should've dropped down, click Profile.
+3. go to the title Active Postings, click the trash icon of the active postings
+4. A pop up of Delete job posting should appear, click Yes
+5. Observe, the job posting is gone
+###### Quick Hire
+1. on the home page, click the top right circle.
+2. a bar should've dropped down, My Applications.
+3. Observe, no jobs should be in that list.
+4. Click Quick Hire, you should see a job pop up.
+5. Swipe Right on the job.
+6. Go back to My Applications.
+7. Observe, The new Job is saved.
+8. Go back Quick Hire, you should see a new job pop up.
+9. Swipe Left on the job
+10. Go back to My Applications.
+11. Observe, No new Job is saved.
+###### Search Job
+###### Generic Word Game
+###### Quiz Game
+###### Add Comment
