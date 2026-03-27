@@ -13,6 +13,7 @@
 |v2.3| 2026-03-26 | Daniel Gorban| added generic word unit tests and user game unit tests|
 |v2.4| 2026-03-27 | Marco Gerra | Added Acceptence Tests|
 |v2.5| 2026-03-27 | Ty Paragas | Added integration tests |
+|v2.6| 2026-03-27 | Luke Steski | Added unit tests for user services |
 ### Roles and Responsibilities
 |Name| NetID| GitHub username| Role|
 |---|---|---|---|
