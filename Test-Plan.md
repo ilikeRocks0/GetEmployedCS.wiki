@@ -134,6 +134,23 @@ Stryker.NET was used to conduct mutation testing on our application.
 11. Clear Language/Tool.
 12. Scroll down and click page 2.
 13. Observe the list has changed.
-###### Generic Word Game
 ###### Quiz Game
+1. On Home Page, click the Resume Helper Tools.
+2. Find Quiz Game section, Click Check it out!
+3. Observe, all the stats values are 0.
+4. Play the game, try to get a correct and an incorrect.
+5. Keep hitting Skip.
+6. Observe, Eventually you should get "no more!" text
+###### Generic Word Game
+1. On Home Page, click the Resume Helper Tools
+2. Find Generic Word Detection, Click Check it out!
+3. Type something in the box that contains hardworking and detail-oriented
+4. Observe, hardworking and detail-oriented is highlighted
 ###### Add Comment
+1. On Home Page, Click the Find Jobs.
+2. Click any job.
+3. Click view comments.
+4. Click into Add a comment bar
+5. Type something.
+6. click the send button.
+7. Observe, how the comment gets added.
