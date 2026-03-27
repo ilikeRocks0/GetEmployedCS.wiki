@@ -1,144 +1,177 @@
-### ChangeLog
-|Version| Change Date| By| Description|
-|---|---|---|---|
-|v1| 2026-02-24 | Marco Gerra | Creating Page|
-|v1.1| 2026-03-03 | Marco Gerra | Added Tests for GameService |
-|v1.2| 2026-03-04 | Marco Gerra | Added Job and User validation |
-|v1.3| 2026-03-05 | Marco Gerra | Added some more Job Test to pass sprint evaluation|
-|v1.4| 2026-03-06 | Luke Steski | Slight adjustment to test history, spelling corrections |
-|v1.5| 2026-03-08 | Marco Gerra | Added More descriptive test names |
-|v2.0| 2026-03-21 | Marco Gerra | Added Tests for Quiz Game|
-|v2.1| 2026-03-24 | Ty Paragas | Added tests for object/entity adapters, CommentsService, JobGameService |
-|v2.2| 2026-03-26 | Karin Plavin| Updated layout, added testing levels table, added section for mutation testing|
-|v2.3| 2026-03-26 | Daniel Gorban| added generic word unit tests and user game unit tests|
-|v2.4| 2026-03-27 | Marco Gerra | Added Acceptence Tests|
-|v2.5| 2026-03-27 | Ty Paragas | Added integration tests |
-|v2.6| 2026-03-27 | Luke Steski | Added unit tests for user services |
+# GetEmployed.cs - Test Plan
+
+### Change Log
+
+| Version | Change Date | By            | Description                                                                    |
+| ------- | ----------- | ------------- | ------------------------------------------------------------------------------ |
+| v1      | 2026-02-24  | Marco Gerra   | Creating Page                                                                  |
+| v1.1    | 2026-03-03  | Marco Gerra   | Added Tests for GameService                                                    |
+| v1.2    | 2026-03-04  | Marco Gerra   | Added Job and User validation                                                  |
+| v1.3    | 2026-03-05  | Marco Gerra   | Added some more Job Test to pass sprint evaluation                             |
+| v1.4    | 2026-03-06  | Luke Steski   | Slight adjustment to test history, spelling corrections                        |
+| v1.5    | 2026-03-08  | Marco Gerra   | Added More descriptive test names                                              |
+| v2.0    | 2026-03-21  | Marco Gerra   | Added Tests for Quiz Game                                                      |
+| v2.1    | 2026-03-24  | Ty Paragas    | Added tests for object/entity adapters, CommentsService, JobGameService        |
+| v2.2    | 2026-03-26  | Karin Plavin  | Updated layout, added testing levels table, added section for mutation testing |
+| v2.3    | 2026-03-26  | Daniel Gorban | added generic word unit tests and user game unit tests                         |
+| v2.4    | 2026-03-27  | Marco Gerra   | Added Acceptence Tests                                                         |
+| v2.5    | 2026-03-27  | Ty Paragas    | Added integration tests                                                        |
+| v2.6    | 2026-03-27  | Luke Steski   | Added unit tests for user services                                             |
+| v2.7    | 2026-03-27  | Karin Plavin  | Updated layout of scope section, added add job testing information             |
+
 ### Roles and Responsibilities
-|Name| NetID| GitHub username| Role|
-|---|---|---|---|
-|Marco Gerra| gerram| ilikeRocks0| Front-end developer, Meeting Taker|
-|Christian Tadena| tadenac| chtadena| Front-end developer |
-|Luke Steski| steskil| lukesteski| Back-end developer, Report writer|
-|Karin Plavin| plavink| KarinP03| Back-end developer |
-|Ty Paragas| paragast| typrgs| Database Manager, Report writer|
-|Daniel Gorban | gorband| DanielGorban |Back-end developer|
 
-# Scope
-Features that will be tested:
-* Accessing Jobs from the database 
-    - Experiences must have a non-empty string for company name, position title, job description
-    - Jobs must have a non-empty string for Job Title, Application Link, Position Type, Employement Type, Job description
-    - Jobs must have a valid Application Link that follows this format (\*.\*) or (\*.\*/\*) and does not contain any invalid characters for urls
-* Handling state logic of the dating job game (none of the same jobs appearing twice in the game)
-    - Cannot Reject or Accept a job before initialization
-    - Test Regular Accepting or Rejecting jobs
-    - Spamming Accept or Reject only changes game stats for valid interaction
-    - Cannot Call GameStats for uninitialized games
-* Handling state logic of the dating user game (none of the same users appearing twice in the game)
-    - Cannot Reject or Accept a user before initialization
-    - Test Regular Accepting or Rejecting users
-    - Spamming Accept or Reject only changes game stats for valid interaction
-    - Cannot Call GameStats for uninitialized games
-* Testing Users from the database
-    - User ID must be greater than 0
-    - Email, Username, Password, About must all be non empty strings
-    - Email must follow the format (\*@\*.\*)
+| Name             | NetID    | GitHub username | Role                               |
+| ---------------- | -------- | --------------- | ---------------------------------- |
+| Marco Gerra      | gerram   | ilikeRocks0     | Front-end developer, Meeting Taker |
+| Christian Tadena | tadenac  | chtadena        | Front-end developer                |
+| Luke Steski      | steskil  | lukesteski      | Back-end developer, Report writer  |
+| Karin Plavin     | plavink  | KarinP03        | Back-end developer                 |
+| Ty Paragas       | paragast | typrgs          | Database Manager, Report writer    |
+| Daniel Gorban    | gorband  | DanielGorban    | Back-end developer                 |
 
-* Testing Quiz Game Validation
-    - Make sure weak sentence is not empty
-    - Make sure strong sentence is not empty
+## Scope
 
-* Testing Quiz Game Logic
-    - Cannot call Answer before we call GetNextItem
-    - Stats should be empty at the start of the game
-    - When you run out of Quiz Items the Quiz Game returns null
-    - When calling GetNextItem before answering it is registered as a skip
-    - Answering with the strong string results in a increase in correct
-    - Answering with the weak string results in a increase in incorrect
-    - Answering with any other string results in a InvalidException
-    - Answering after strong string twice/weak string twice results in an InvalidException 
+Features that will be tested, as of the end of sprint 3:
 
-* Testing QuizGameConnector
-    - Make sure user has an active session
-    - When reinitializing session it should reset stats
+**Application management**: Allows users to save and unsave jobs from various areas of the application and view their list of saved jobs.
+Scope tested:
 
-* Testing QuizGameService
-   - Make sure current user is not negative
-   - Make sure answer is not empty
+- A list of jobs that have been saved should be able to be retrieved from the database separately from the list of all jobs, and subsets of the saved jobs can be retrieved when certain filters are applied (e.g. just jobs that list Java as a language used in the position).
+- Saving jobs via the search jobs page and the job seeker's game view, and unsaving jobs from the search jobs page and the list of the user's saved jobs.
+- Retrieved saved jobs are complete; they contain all necesssary job information (employer, title, locations, languages, job description, etc.).
+- Filters and specific search terms can be applied to get a subset of jobs.
+- Ensuring saved jobs cannot be saved again and can only change to unsaved, and that unsaved jobs can only change saved.
 
-* Testing GenericWordsService
-   - make sure it recognizes when paragraph is empty
-   - Make sure it recognizes when words are repeated
-   - Make sure it recognizes when words that have punctuation around them
-   - Make sure it recognizes when words that have punctuation in them
-   - Make sure it works with capitalizations
-   - Make sure it works when lots of space exists
+**Resume and Cover Letter Improvement**: Lets users improve their writing skills by showing them how to structure sentences, suggest different words, or showing which words to avoid. This is done through a generic word detector and a quiz game to teach them how to identify well-written resume statements.
+Scope tested:
 
-* Testing CommentsService
-   - Verify getting comments for an invalid job ID throws error
-   - Verify that the creating user entity for the poster exists in the database
-   - Ensure comments have real content (e.g. not empty)
+- Recognition of when the word detector has no provided text yet, and a lack of detection behaviour when there's nothing to detect.
+- Recognition of when the word detector has been provided with text containing repeated words and punctuation around or in words, and appropriate detection based on the content.
+- Ensuring the word detector works as expected with varying capitalizations and spacing of text provided to it.
+- Access to the sentence strength game and its stats is only provided when the user is logged in and the game has been properly initialized.
+- The sentence strength quiz game assesses whether answers are correct or incorrect accurately and doesn't skip to the next pair of sentences prematurely.
+- Sentence strength quiz game should update the amount answered correctly and incorrectly accurately (stats).
+- Ensuring sentences are retrieved properly from the database and are displayed properly.
+- Ensuring spamming or rapid user behaviour is addressed properly with caught exceptions.
 
-* Testing Adapters
-   - Ensure all adapters for objects/entities correctly validate object/entity attributes
+**Search jobs**: A more traditional job board that is tailored to technology positions. Filters allow users to narrow down available jobs to their desired needs and skills. Users can also save jobs from this page.
+Scope tested:
 
-* Testing UserService
-   - Ensure jobs with invalid inputs cannot be saved
-   - Ensure already saved job cannot be saved again
-   - Ensure non-saved jobs cannot be un-saved
-   - Can only login or retrieve profile with good credentials
+- A list of jobs that have been uploaded and exist in the application should be able to be retrieved from the database separately from the list of all jobs, and subsets of the jobs can be retrieved when certain filters are applied (e.g. just jobs that list Java as a language used in the position).
+- Filters and specific search terms can be applied to get a subset of jobs.
+- Retrieved saved jobs are complete; they contain all necesssary job information (employer, title, locations, languages, job description, etc.).
 
-# Test Methodology
+**Dating job game**: A Tinder inspired matching system where a jub seeking user is given a job and swipes right to save it or left to skip it. Employer users can also participate in the game, but it shows them candidates on the platform instead. In both cases, the number of jobs saved and skipped in the session is displayed.
+Scope tested:
+
+- Access to the game and its stats is only provided when the user is logged in and the game has been properly initialized.
+- The game assesses whether a job (job seeker view) or user (employer view) has been saved or passed on, and doesn't skip to presenting the next job prematurely.
+- The game should update the amount saved and passed on accurately (stats).
+- Ensuring jobs and users are retrieved properly from the database and are displayed properly.
+- Ensuring spamming or rapid user behaviour is addressed properly with caught exceptions.
+- Ensuring jobs and users do not appear multiple times in the same game instance.
+
+**Add Job**: Users and companies can both add job postings to the website, as well as delete and update them later as needed.
+Scope tested:
+
+- Only allowing an existing user to add a job to the application.
+- Recognizing when a user who is adding a job is an employer or a job seeker, and updating the job's poster (uploader) name accordingly.
+- Ensuring only a logged in user can add jobs, and only the creator of a job can delete or edit it.
+- Ensuring the format of the job information is valid (e.g. email is formatted correctly), or preventing actions from being completed on the job accordingly (e.g. thrown and caught exception).
+
+**Job Search Community**: Users and employers both have their own public facing profiles to share who they are and what they're looking for with the community. We also allow users to comment on job postings, and view each other's profiles and company profiles to learn more about them.
+Scope tested:
+
+- User accounts can be created, either as a job seeker or employer, only with correct credentials.
+- A user account that exists can be logged into when providing the correct credentials for it.
+- Incorrect credentials like empty email or password upon user creation or log in attempts trigger the appropriate response (e.g. caught exception).
+- Credentials for user emails match specific formatting when creating an account or logging in.
+- Profiles can only be viewed if they contain well-formatted credentials (e.g. an email address in a valid format).
+- Comments can be added to and be retrieved for a job if the job is valid.
+- Comments can only be added or exist if the user account for them is valid and the comment contains real content (e.g. not empty).
+
+**Additional, general areas that have been tested**: these span across multiple features.
+
+- Accessing Jobs from the database
+  - Experiences must have a non-empty string for company name, position title, job description
+  - Jobs must have a non-empty string for Job Title, Application Link, Position Type, Employement Type, Job description
+  - Jobs must have a valid Application Link that follows this format (\*.\*) or (\*.\*/\*) and does not contain any invalid characters for urls
+
+- Accessing Users from the database
+  - User ID must be greater than 0
+  - Email, Username, Password, About must all be non empty strings
+  - Email must follow the format (\*@\*.\*)
+
+* Using Adapters
+  - Ensure all adapters for objects/entities correctly validate object/entity attributes
+
+## Test Methodology
 
 ### Testing Tools
-* NUnit - Testing Framework
-* Coverlet - Code Cover report
-* Stryker.NET - Mutation Testing
+
+- NUnit - Testing Framework
+- Coverlet - Code Cover report
+- Stryker.NET - Mutation Testing
 
 ### Test Levels
-|Test Level|Scope & Requirement|Methodology|
-|---|---|---|
-|Unit Testing|At least 10 tests per core feature, for a total of at least 60 tests.|NUnit used to mock the dependencies and create tests for every public function to verify logic works as possible in isolation.|
-|Integration Testing|10 tests total covering interactions between core features. Testing includes creation, conversion and retrieval of business objects using a connection to a test database, as well as verifying common interactions between the service layer and persistence layer.|NUnit used to test API flow for common calls as they flow through features.|
-|Acceptance Testing|End-user testing for every user story (13 stories)|Team members will manually walk through the application to test each user story's criteria.|
-|Regression Testing|Running unit and integration tests on every pull request and every push to the ```dev``` and ```main``` branches.|Using our GitHub Actions CI pipeline, all unit and integration tests are run automatically.|
+
+| Test Level          | Scope & Requirement                                                                                                                                                                                                                                                  | Methodology                                                                                                                    |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Unit Testing        | At least 10 tests per core feature, for a total of at least 60 tests.                                                                                                                                                                                                | NUnit used to mock the dependencies and create tests for every public function to verify logic works as possible in isolation. |
+| Integration Testing | 10 tests total covering interactions between core features. Testing includes creation, conversion and retrieval of business objects using a connection to a test database, as well as verifying common interactions between the service layer and persistence layer. | NUnit used to test API flow for common calls as they flow through features.                                                    |
+| Acceptance Testing  | End-user testing for every user story (13 stories)                                                                                                                                                                                                                   | Team members will manually walk through the application to test each user story's criteria.                                    |
+| Regression Testing  | Running unit and integration tests on every pull request and every push to the `dev` and `main` branches.                                                                                                                                                            | Using our GitHub Actions CI pipeline, all unit and integration tests are run automatically.                                    |
 
 ### CI/CD Workflow
+
 On pull requests or merges the CI will restore dependencies, build both the backend and frontend and then run tests.
 Then for CD, when the code is merged, it builds/tests for front and back end. Then it creates images of each and pushes them to Docker Hub.
 
 ### Mutation Testing
+
 Stryker.NET was used to conduct mutation testing on our application. 71.32% Mutation Score For Business Logic. 77.38% Mutation Score For Back-end Queries.
 
-# Acceptence Tests
-###### Create Account
+### Acceptence Tests
+
+#### Create Account
+
 1. On the login page, click Register now!
 2. Click Job Seeker.
 3. Fill out Job Seeker information.
 4. Observe, you should see a Registration Successful
-###### Login 
+
+#### Login
+
 1. fill in the email slot with a valid email.
 2. fill in the password with a valid password that is paired with the email.
 3. Observe, you should be taken to the home page.
-###### Log Out
+
+#### Log Out
+
 1. on the home page, click the top right circle
 2. a bar should've dropped down, click Logout
 3. Observe, you should be taken to the login page
-###### Add Job
+
+#### Add Job
+
 1. on the home page, click the top right circle.
 2. a bar should've dropped down, click Profile.
 3. go to the title Active Postings, click + Post a New Job
 4. Fill in valid data
 5. Click Post Job
 6. Observe, the new job added to the Active Posting List
-###### Remove Job
+
+#### Remove Job
+
 1. on the home page, click the top right circle.
 2. a bar should've dropped down, click Profile.
 3. go to the title Active Postings, click the trash icon of the active postings
 4. A pop up of Delete job posting should appear, click Yes
 5. Observe, the job posting is gone
-###### Quick Hire
+
+#### Quick Hire
+
 1. on the home page, click the top right circle.
 2. a bar should've dropped down, My Applications.
 3. Observe, no jobs should be in that list.
@@ -150,7 +183,9 @@ Stryker.NET was used to conduct mutation testing on our application. 71.32% Muta
 9. Swipe Left on the job
 10. Go back to My Applications.
 11. Observe, No new Job is saved.
-###### Search Job
+
+#### Search Job
+
 1. On the home page, click Find Jobs
 2. Observe, there is a list of Jobs.
 3. type "Software" in the search bar.
@@ -164,19 +199,25 @@ Stryker.NET was used to conduct mutation testing on our application. 71.32% Muta
 11. Clear Language/Tool.
 12. Scroll down and click page 2.
 13. Observe the list has changed.
-###### Quiz Game
+
+#### Quiz Game
+
 1. On Home Page, click the Resume Helper Tools.
 2. Find Quiz Game section, Click Check it out!
 3. Observe, all the stats values are 0.
 4. Play the game, try to get a correct and an incorrect.
 5. Keep hitting Skip.
 6. Observe, Eventually you should get "no more!" text
-###### Generic Word Game
+
+#### Generic Word Game
+
 1. On Home Page, click the Resume Helper Tools
 2. Find Generic Word Detection, Click Check it out!
 3. Type something in the box that contains hardworking and detail-oriented
 4. Observe, hardworking and detail-oriented is highlighted
-###### Add Comment
+
+#### Add Comment
+
 1. On Home Page, Click the Find Jobs.
 2. Click any job.
 3. Click view comments.
