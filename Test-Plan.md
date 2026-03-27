@@ -8,6 +8,7 @@
 |v1.4| 2026-03-06 | Luke Steski | Slight adjustment to test history, spelling corrections |
 |v1.5| 2026-03-08 | Marco Gerra | Added More descriptive test names |
 |v2.0| 2026-03-21 | Marco Gerra | Added Tests for Quiz Game|
+|v2.1| 2026-03-26 | Karin Plavin| Updated layout, added testing levels table, added section for mutation testing|
 
 ### Roles and Responsibilities
 |Name| NetID| GitHub username| Role|
@@ -57,11 +58,25 @@ Features that will be tested:
    - Make sure current user is not negative
    - Make sure answer is not empty
 
-# Testing Tools
+# Test Methodology
+
+### Testing Tools
 * NUnit - Testing Framework
 * Coverlet - Code Cover report
 * Stryker.NET - Mutation Testing
 
+### Test Levels
+|Test Level|Scope & Requirement|Methodology|
+|---|---|---|
+|Unit Testing|At least 10 tests per core feature, for a total of at least 60 tests.|NUnit used to mock the dependencies and create tests for every public function to verify logic works as possible in isolation.|
+|Integration Testing|10 tests total covering interactions between core features.|NUnit used to test API flow for common calls as they flow through features.|
+|Acceptance Testing|End-user testing for every user story (13 stories)|Team members will manually walk through the application to test each user story's criteria.|
+|Regression Testing|Running unit and integration tests on every pull request and every push to the ```dev``` and ```main``` branches.|Using our GitHub Actions CI pipeline, all unit and integration tests are run automatically.|
+
 ### CI/CD Workflow
 On pull requests or merges the CI will restore dependencies, build both the backend and frontend and then run tests.
 Then for CD, when the code is merged, it builds/tests for front and back end. Then it creates images of each and pushes them to Docker Hub.
+
+
+### Mutation Testing
+Stryker.NET was used to conduct mutation testing on our application. 
