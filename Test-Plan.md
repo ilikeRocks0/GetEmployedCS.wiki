@@ -74,6 +74,14 @@ Features that will be tested:
    - Make sure it works with capitalizations
    - Make sure it works when lots of space exists
 
+* Testing CommentsService
+   - Verify getting comments for an invalid job ID throws error
+   - Verify that the creating user entity for the poster exists in the database
+   - Ensure comments have real content (e.g. not empty)
+
+* Testing Adapters
+   - Ensure all adapters for objects/entities correctly validate object/entity attributes
+
 # Test Methodology
 
 ### Testing Tools
