@@ -100,14 +100,13 @@ Features that will be tested:
 |Test Level|Scope & Requirement|Methodology|
 |---|---|---|
 |Unit Testing|At least 10 tests per core feature, for a total of at least 60 tests.|NUnit used to mock the dependencies and create tests for every public function to verify logic works as possible in isolation.|
-|Integration Testing|10 tests total covering interactions between core features.|NUnit used to test API flow for common calls as they flow through features.|
+|Integration Testing|10 tests total covering interactions between core features.|NUnit used to test API flow for common calls as they flow through features. Testing includes creation, conversion and retrieval of business objects using a connection to a test database, as well as verifying common interactions between the service layer and persistence layer. |
 |Acceptance Testing|End-user testing for every user story (13 stories)|Team members will manually walk through the application to test each user story's criteria.|
 |Regression Testing|Running unit and integration tests on every pull request and every push to the ```dev``` and ```main``` branches.|Using our GitHub Actions CI pipeline, all unit and integration tests are run automatically.|
 
 ### CI/CD Workflow
 On pull requests or merges the CI will restore dependencies, build both the backend and frontend and then run tests.
 Then for CD, when the code is merged, it builds/tests for front and back end. Then it creates images of each and pushes them to Docker Hub.
-
 
 ### Mutation Testing
 Stryker.NET was used to conduct mutation testing on our application. 71.32% Mutation Score For Business Logic. 77.38% Mutation Score For Back-end Queries.
