@@ -100,7 +100,7 @@ Features that will be tested:
 |Test Level|Scope & Requirement|Methodology|
 |---|---|---|
 |Unit Testing|At least 10 tests per core feature, for a total of at least 60 tests.|NUnit used to mock the dependencies and create tests for every public function to verify logic works as possible in isolation.|
-|Integration Testing|10 tests total covering interactions between core features.|NUnit used to test API flow for common calls as they flow through features. Testing includes creation, conversion and retrieval of business objects using a connection to a test database, as well as verifying common interactions between the service layer and persistence layer. |
+|Integration Testing|10 tests total covering interactions between core features. Testing includes creation, conversion and retrieval of business objects using a connection to a test database, as well as verifying common interactions between the service layer and persistence layer.|NUnit used to test API flow for common calls as they flow through features.|
 |Acceptance Testing|End-user testing for every user story (13 stories)|Team members will manually walk through the application to test each user story's criteria.|
 |Regression Testing|Running unit and integration tests on every pull request and every push to the ```dev``` and ```main``` branches.|Using our GitHub Actions CI pipeline, all unit and integration tests are run automatically.|
 
