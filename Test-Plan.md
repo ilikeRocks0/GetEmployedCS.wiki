@@ -66,6 +66,14 @@ Features that will be tested:
    - Make sure current user is not negative
    - Make sure answer is not empty
 
+* Testing GenericService
+   - make sure it recognizes when paragraph is empty
+   - Make sure it recognizes when words are repeated
+   - Make sure it recognizes when words that have punctuation around them
+   - Make sure it recognizes when words that have punctuation in them
+   - Make sure it works with capitalizations
+   - Make sure it works when lots of space exists
+
 # Test Methodology
 
 ### Testing Tools
