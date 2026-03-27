@@ -79,7 +79,7 @@ Then for CD, when the code is merged, it builds/tests for front and back end. Th
 
 
 ### Mutation Testing
-Stryker.NET was used to conduct mutation testing on our application. 
+Stryker.NET was used to conduct mutation testing on our application. 71.32% Mutation Score For Business Logic. 77.38% Mutation Score For Back-end Queries
 
 # Acceptence Tests
 ###### Create Account
