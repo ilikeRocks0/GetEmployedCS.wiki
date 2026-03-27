@@ -466,3 +466,19 @@ Solution:
 
 #### Final notes:
 We will construct the slides on sunday. The seminar will be 13 minutes long with 2-3 mintutes of questions.
+
+# Meeting Mar 24:
+### Step 12:
+#### Go through Rubric:
+##### Make design and architecture documents consistent with code
+Daniel is going to go through the architecture diagram to make sure everything is still consistent.
+
+##### Set up Continous Ceployment/Delivery (CD)
+Christian said CD is already up and running.
+
+##### Complete unit, integration, aceeptance testing as planned
+Christian said he can write acceptence tests.
+
+##### Features that still need to be complete:
+The Quiz Game.
+
