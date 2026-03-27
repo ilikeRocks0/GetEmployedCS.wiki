@@ -467,18 +467,61 @@ Solution:
 #### Final notes:
 We will construct the slides on sunday. The seminar will be 13 minutes long with 2-3 mintutes of questions.
 
-# Meeting Mar 24:
+
+# Meeting Mar 8:
 ### Step 12:
+#### Review Marco Slides:
+Here are some slides for the technical seminar, take a look and tell me what you think.
+https://docs.google.com/presentation/d/1t6Qk7a7-BY6Vx5MXoWQokh2UE1Nt-sbmidf3zmKsv_s/edit?usp=sharing
+
+#### New features for the sprint
+Resume and Cover Letter Improvement Tools
+this requires 3 components
+
+##### Add Job
+just a simple page and an endpoint
+have to be employer
+
+##### Subscribe to new postings 
+sends us an email
+needs a page to give
+
+# Meeting Mar 10:
+### Step 13:
+#### Planning for project:
+Karin - wrapping up with job saving stuff.
+Christian - Setting up login security.
+
+#### Prepare for technique seminar:
+Karin and Marco meeting at 11:30 - 1:30.
+
+# Meeting Mar 22:
+### Step 14:
+#### Running Project updated:
+We have secure connection now with https, so we need to run the project with,
+- Front-end: ``` npm run dev ``` 
+- Back-end ```dotnet dev-certs https --trust```
+
+### Code Coverage is up:
+run with the following commands:
+```dotnet test --collect:"XPlat Code Coverage"```
+```reportgenerator -reports:"**/coverage.cobertura.xml" -targetdir:"coverage_html" -reporttypes:Html```
+
+# Meeting Mar 24:
+### Step 15:
 #### Go through Rubric:
-##### Make design and architecture documents consistent with code
+#### Make design and architecture documents consistent with code
 Daniel is going to go through the architecture diagram to make sure everything is still consistent.
 
-##### Set up Continous Ceployment/Delivery (CD)
+#### Set up Continous Ceployment/Delivery (CD)
 Christian said CD is already up and running.
 
-##### Complete unit, integration, aceeptance testing as planned
+#### Complete unit, integration, aceeptance testing as planned
 Christian said he can write acceptence tests.
 
-##### Features that still need to be complete:
-The Quiz Game.
+#### Features that still need to be complete:
+- The Quiz Game
+- Generic Word Detector
+- Add Job
+- Employer POV
 
