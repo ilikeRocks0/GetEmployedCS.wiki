@@ -82,6 +82,12 @@ Features that will be tested:
 * Testing Adapters
    - Ensure all adapters for objects/entities correctly validate object/entity attributes
 
+* Testing UserService
+   - Ensure jobs with invalid inputs cannot be saved
+   - Ensure already saved job cannot be saved again
+   - Ensure non-saved jobs cannot be un-saved
+   - Can only login or retrieve profile with good credentials
+
 # Test Methodology
 
 ### Testing Tools
