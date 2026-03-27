@@ -121,6 +121,19 @@ Stryker.NET was used to conduct mutation testing on our application.
 10. Go back to My Applications.
 11. Observe, No new Job is saved.
 ###### Search Job
+1. On the home page, click Find Jobs
+2. Observe, there is a list of Jobs.
+3. type "Software" in the search bar.
+4. Observe, there only exists Jobs with "Software" in the name.
+5. Empty the search bar.
+6. In Job Type Select Co-op.
+7. Observe, there only exists Jobs with Co-op term.
+8. Clear Job Type.
+9. In Language/Tool Click C#.
+10. Observe, there only exists Jobs with C# term.
+11. Clear Language/Tool.
+12. Scroll down and click page 2.
+13. Observe the list has changed.
 ###### Generic Word Game
 ###### Quiz Game
 ###### Add Comment
