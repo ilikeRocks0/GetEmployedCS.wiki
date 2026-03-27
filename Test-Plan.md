@@ -9,7 +9,8 @@
 |v1.5| 2026-03-08 | Marco Gerra | Added More descriptive test names |
 |v2.0| 2026-03-21 | Marco Gerra | Added Tests for Quiz Game|
 |v2.1| 2026-03-26 | Karin Plavin| Updated layout, added testing levels table, added section for mutation testing|
-|v2.2| 2026-03-27 | Marco Gerra | Added Acceptence Tests|
+|v2.2| 2026-03-26 | Daniel Gorban| added Generic word unit tests and user game unit tests|
+|v2.3| 2026-03-27 | Marco Gerra | Added Acceptence Tests|
 ### Roles and Responsibilities
 |Name| NetID| GitHub username| Role|
 |---|---|---|---|
