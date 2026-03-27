@@ -8,9 +8,11 @@
 |v1.4| 2026-03-06 | Luke Steski | Slight adjustment to test history, spelling corrections |
 |v1.5| 2026-03-08 | Marco Gerra | Added More descriptive test names |
 |v2.0| 2026-03-21 | Marco Gerra | Added Tests for Quiz Game|
-|v2.1| 2026-03-26 | Karin Plavin| Updated layout, added testing levels table, added section for mutation testing|
-|v2.2| 2026-03-26 | Daniel Gorban| added generic word unit tests and user game unit tests|
-|v2.3| 2026-03-27 | Marco Gerra | Added Acceptence Tests|
+|v2.1| 2026-03-24 | Ty Paragas | Added tests for object/entity adapters, CommentsService, JobGameService |
+|v2.2| 2026-03-26 | Karin Plavin| Updated layout, added testing levels table, added section for mutation testing|
+|v2.3| 2026-03-26 | Daniel Gorban| added generic word unit tests and user game unit tests|
+|v2.4| 2026-03-27 | Marco Gerra | Added Acceptence Tests|
+|v2.5| 2026-03-27 | Ty Paragas | Added integration tests |
 ### Roles and Responsibilities
 |Name| NetID| GitHub username| Role|
 |---|---|---|---|
