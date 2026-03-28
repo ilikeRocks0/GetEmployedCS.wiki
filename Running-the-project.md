@@ -32,6 +32,14 @@ run ```dotnet run --launch-profile https```
 you may need to run:
 run ```dotnet dev-certs https --trust```
 
+# Docker Version
+With Docker installed, go to the root directory of the project.
+You can run ```docker compose build``` to build the images.
+And run ```docker compose up``` once everything is built to spin up images.
+
+Then open a browser tab and go to ```https://localhost/login``` where you may receive a warning but click the option that say proceed anyways.
+Run ```docker compose down``` to remove containers.
+
 # Code Coverage
 To run code coverage go to the root of the project
 
