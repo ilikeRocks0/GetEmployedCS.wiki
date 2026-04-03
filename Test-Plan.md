@@ -18,6 +18,7 @@
 | v2.5    | 2026-03-27  | Ty Paragas    | Added integration tests                                                        |
 | v2.6    | 2026-03-27  | Luke Steski   | Added unit tests for user services                                             |
 | v2.7    | 2026-03-27  | Karin Plavin  | Updated layout of scope section, added add job testing information             |
+| v3.0    | 2026-04-02  | Karin Plavin  | Added initial info for load testing                                            |
 
 ### Roles and Responsibilities
 
@@ -132,7 +133,25 @@ Then for CD, when the code is merged, it builds/tests for front and back end. Th
 
 Stryker.NET was used to conduct mutation testing on our application. 71.32% Mutation Score For Business Logic. 77.38% Mutation Score For Back-end Queries.
 
-### Acceptence Tests
+### Load Testing
+
+NBomber was used to create and run load testing on our application. 
+We [were/were not] able to fulfill the load testing requirement of concurrently handling at least 20 users generating a total of 200 requests per minute.
+
+Some of our features only utilize one kind of request (POST or GET) as that is all they require to fulfill the necessary functionality. In order to ensure sufficient coverage of the code base, some features run multiple of one kind or request or multiple request types. 
+
+| Feature | GET Request | POST Request | DELETE Request |
+|-|-|-|-|
+| Application Management | | | |
+| Search Jobs | | | |
+| Add Jobs | | | |
+| Resume and Cover Letter Improvement | | Identifying generic words in a sentence, initializing and playing the sentence power quiz| |
+| Dating Job Game | | | |
+| Job Search Community | | Logging in a user, logging out a user | |
+| Not feature specific | Accessing the application's main page | | |
+
+
+### Acceptance Tests
 
 #### Create Account
 
