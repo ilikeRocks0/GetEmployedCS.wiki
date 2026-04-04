@@ -19,6 +19,7 @@
 | v2.6    | 2026-03-27  | Luke Steski   | Added unit tests for user services                                             |
 | v2.7    | 2026-03-27  | Karin Plavin  | Updated layout of scope section, added add job testing information             |
 | v3.0    | 2026-04-02  | Karin Plavin  | Added initial info for load testing                                            |
+| v3.1    | 2026-04-03  | Karin Plavin  | Updated load testing information                                               |
 
 ### Roles and Responsibilities
 
@@ -142,11 +143,11 @@ Some of our features only utilize one kind of request (POST or GET) as that is a
 
 | Feature | GET Request | POST Request | DELETE Request |
 |-|-|-|-|
-| Application Management | | | |
-| Search Jobs | | | |
+| Application Management | Viewing all saved jobs | Saving a job, unsaving a job | |
+| Search Jobs | Viewing all jobs | | |
 | Add Jobs | | | |
 | Resume and Cover Letter Improvement | | Identifying generic words in a sentence, initializing and playing the sentence power quiz| |
-| Dating Job Game | | | |
+| Dating Job Game | | Initializing the job and user games, accepting and rejecting jobs or users | |
 | Job Search Community | | Logging in a user, logging out a user | |
 | Not feature specific | Accessing the application's main page | | |
 
