@@ -525,3 +525,22 @@ Christian said he can write acceptence tests.
 - Add Job
 - Employer POV
 
+# Meeting Mar 29:
+### Step 16:
+#### Check up:
+What is everyone doing?
+- Christian, working with OpenRouter and SMTP.
+- Karin, organizing backend files
+- Luke, working on security scanner
+
+# Meeting Mar 31:
+### Step 17:
+#### Rubric Check:
+we need: 
+- everything works in prod (Docker) with no bugs since that will decrease our marks - potentially still work in progress as we keep adding functionality
+- directory/package restructure - my task
+- code quality: comments - my task but others may be quicker at adding comments to some stuff they made, if we're low on time later in the week
+- coding style enforced - I think we're good here. maybe we should update the README to clearly say up top where to find important docs like code style, meeting minutes, etc
+- CI/CD - works well with no bugs; only get 0.5/1 if only one is buggy and 0 if both are buggy but I'm not overly worried
+- load testing - Marco is on it
+- security scanner (SonarCloud) in CO pipeline -  I don't recall if anyone was taking this on
