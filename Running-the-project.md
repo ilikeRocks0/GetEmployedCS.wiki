@@ -1,3 +1,7 @@
+# Hosted Site
+The easiest way to use the app is by going to https://getemployedcs.ca where we are hosting our app on Render.
+Since we are on the Render free tier, the web services will shut down after 15 minutes of inactivity. This means that the first request to the site will take much longer to process, but should speed up afterwards.
+
 # Installing dependecies
 ```choco install nodejs.install```
 
@@ -34,8 +38,9 @@ run ```dotnet dev-certs https --trust```
 
 # Docker Version
 With Docker installed, go to the root directory of the project.
-You can run ```docker compose build``` to build the images.
-And run ```docker compose up``` once everything is built to spin up images.
+You can run ```docker compose build``` to build the images of your current local branch.
+And run ```docker compose up``` once everything is built to spin up containers.
+Or you can run ```docker compose up --build``` to do build images of your current branch and start the containers.
 
 Then open a browser tab and go to ```https://localhost/login``` where you may receive a warning but click the option that say proceed anyways.
 Run ```docker compose down``` to remove containers.
