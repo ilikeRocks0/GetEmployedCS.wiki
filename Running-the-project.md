@@ -64,8 +64,9 @@ open: a new folder is created StrykerOutput. there should be a link to the repor
 # Load Testing
 To run load testing start at the root of the project
 
-run ```docker compose up```
+run ```docker compose --build```
 
+run ```docker compose up```
 create a new terminal and cd to back-end-load-tests
 
 run ```dotnet run```, (it is good practice to clean your reports file before running)
