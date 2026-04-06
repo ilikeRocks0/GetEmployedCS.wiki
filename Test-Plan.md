@@ -21,6 +21,7 @@
 | v3.0    | 2026-04-02  | Karin Plavin  | Added initial info for load testing                                            |
 | v3.1    | 2026-04-03  | Karin Plavin  | Updated load testing information                                               |
 | v3.2    | 2026-04-05  | Karin Plavin  | Updated load testing information                                               |
+| v3.3    | 2026-04-05  | Karin Plavin  | Updated load testing information                                               |
 
 ### Roles and Responsibilities
 
@@ -137,8 +138,7 @@ Stryker.NET was used to conduct mutation testing on our application. 71.32% Muta
 
 ### Load Testing
 
-NBomber was used to create and run load testing on our application. 
-We [were/were not] able to fulfill the load testing requirement of concurrently handling at least 20 users generating a total of 200 requests per minute.
+We used NBomber to create and run load testing on our application. 
 
 Some of our features only utilize one kind of request (POST or GET) as that is all they require to fulfill the necessary functionality. In order to ensure sufficient coverage of the code base, some features run multiple of one kind or request or multiple request types. 
 
