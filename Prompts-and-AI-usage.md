@@ -3,12 +3,12 @@ I was wondering if you can provide me with 10 good sentences paired with 10 bad 
 bad - I created a RPG game over the summer
 good - Developed an RPG game in Unreal engine that has 25 concurrent players
 
-Bad: Helped with customer service at a retail store
-Good: Resolved 40+ customer inquiries daily at a high-volume retail location, maintaining a 95% satisfaction rating
-Bad: Did social media for the company
-Good: Managed Instagram and LinkedIn accounts, growing combined followers by 3,200 in 6 months through targeted content strategy
-Bad: Worked on a website redesign
-Good: Led front-end redesign of company website using React, reducing page load time by 40% and increasing mobile conversions by 18%
+Bad: Helped with customer service at a retail store\n
+Good: Resolved 40+ customer inquiries daily at a high-volume retail location, maintaining a 95% satisfaction rating\n
+Bad: Did social media for the company\n
+Good: Managed Instagram and LinkedIn accounts, growing combined followers by 3,200 in 6 months through targeted content strategy\n
+Bad: Worked on a website redesign\n
+Good: Led front-end redesign of company website using React, reducing page load time by 40% and increasing mobile conversions by 18%\n
 Bad: Was in charge of training new employees
 Good: Onboarded and trained 12 new hires over 2 years, developing a structured 3-week training program still used company-wide
 Bad: Helped increase sales
