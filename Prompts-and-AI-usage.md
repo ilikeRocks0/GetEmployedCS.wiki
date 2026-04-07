@@ -94,9 +94,9 @@ Seasoned — Sounds dated; just state your years of experience and let it speak 
 Liaison — Often misused and overused to make a communication role sound more impressive than it was<br>
 Exposed to — Signals you observed something rather than actually doing it; replace with what you actively contributed<br>
 
-# Automated rebasing, and commits
+# Automated rebasing, and squashing
 
-We did use Claude code to assist in the automation of large git operations. Since the branch was fairly large, we wanted to easily squash the amount of commits within it and rebase it to catch up with the current dev branch at the time of development. Our prompt was "rebase this branch onto dev, put all of its relevant commits on the top, then squash them to create a single commit", and the output can be seen in commit dd722bf where caude is mentioned as a contributor. This is otherwise meant to assist in merging human written code.
+We did use Claude code to assist in the automation of large git operations. Since the branch was fairly large, we wanted to easily squash the amount of commits within it and rebase it to catch up with the current dev branch at the time of development. Our prompt was "rebase this branch onto dev, put all of its relevant commits on the top, then squash them to create a single commit, then force push it to the remote branch", and the output can be seen in commit dd722bf where caude is mentioned as a contributor. This is otherwise meant to assist in merging human written code.
 
 
 
