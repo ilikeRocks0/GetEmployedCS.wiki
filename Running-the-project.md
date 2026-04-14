@@ -48,7 +48,7 @@ Run ```docker compose down``` to remove containers.
 # Code Coverage
 To run code coverage go to the root of the project
 
-run: ```dotnet test --collect:"XPlat Code Coverage"```
+run: ```dotnet test --collect:"XPlat Code Coverage" --settings coverage.runsettings```
 
 run: ```reportgenerator -reports:"**/coverage.cobertura.xml" -targetdir:"coverage_html" -reporttypes:Html```
 
