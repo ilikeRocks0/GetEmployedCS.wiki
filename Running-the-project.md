@@ -55,7 +55,7 @@ run: ```reportgenerator -reports:"**/coverage.cobertura.xml" -targetdir:"coverag
 open: the index file in coverage_html/index.htm
 
 # Mutation Testing
-To run code coverage go to the root of the project
+To run mutation tests go to the root of the project
 
 run: ```dotnet stryker```
 
