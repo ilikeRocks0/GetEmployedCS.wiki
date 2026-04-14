@@ -46,7 +46,7 @@ Then open a browser tab and go to ```https://localhost/login``` where you may re
 Run ```docker compose down``` to remove containers.
 
 # Code Coverage
-To run code coverage go to the root of the project
+To run code coverage go to the root of the project. Make sure to delete the TestResults folder.
 
 run: ```dotnet test --collect:"XPlat Code Coverage" --settings coverage.runsettings```
 
